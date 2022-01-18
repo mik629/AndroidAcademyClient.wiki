@@ -1,3 +1,4 @@
+* Kotlin
 * Jetpack Compose
 * MVU (Model View Update, unidirectional data flow)
 * [SqlDelight](https://kotlinlang.org/docs/kmm-configure-sqldelight-for-data-storage.html)
