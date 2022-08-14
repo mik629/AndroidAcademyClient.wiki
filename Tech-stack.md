@@ -4,7 +4,7 @@
 * [SqlDelight](https://kotlinlang.org/docs/kmm-configure-sqldelight-for-data-storage.html)
 * [Ktor](https://ktor.io/docs/client.html)
 * Glide
-* Dagger/Hilt
+* Dagger/Hilt does not work for KMM? -> Koin/Kodein?
 * DataStore
 * WorkManager
 * Timber
