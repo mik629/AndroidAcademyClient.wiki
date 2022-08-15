@@ -1,3 +1,5 @@
+Found a good KMM tech summary [here](https://github.com/terrakok/kmm-awesome) from author of cicerone.
+
 * Kotlin
 * Jetpack Compose
 * MVU (Model View Update, unidirectional data flow)
