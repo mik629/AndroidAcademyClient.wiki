@@ -5,9 +5,9 @@ Found a good KMM tech summary [here](https://github.com/terrakok/kmm-awesome) fr
 * MVU (Model View Update, unidirectional data flow)
 * [SqlDelight](https://kotlinlang.org/docs/kmm-configure-sqldelight-for-data-storage.html)
 * [Ktor](https://ktor.io/docs/client.html)
-* Glide
-* Dagger/Hilt does not work for KMM? -> Koin/Kodein?
-* DataStore
+* Coil/Glide
+* Koin
+* DataStore/AccountManager
 * WorkManager
 * Timber
 * JUnit 5
